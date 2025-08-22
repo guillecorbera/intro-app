@@ -1,0 +1,18 @@
+/* src/styles/global.css */
+#welcome-content {
+  opacity: 0;
+  visibility: hidden;
+  display: block; /* Asegura que no herede display: none */
+  transition: opacity 1500ms ease, visibility 1500ms ease;
+}
+
+#welcome-content.welcome-hidden {
+  opacity: 0;
+  visibility: hidden;
+  /* No uses display: none aquí */
+}
+
+#welcome-content.welcome-visible {
+  opacity: 1;
+  visibility: visible;
+}
